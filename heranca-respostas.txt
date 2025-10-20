@@ -1,0 +1,16 @@
+Herança é um conceito da (POO) que permite que uma classe aproveite atributos e métodos de outra classe.
+Ex: A classe que “recebe” as características é chamada de classe filha, e a que “passa” as características é a classe mãe (ou pai).
+
+Exemplo: classe "Animal". Todos os animais têm características em comum, como: "respirar, comer e se mover."
+Mas o cachorro, por exemplo, herda características da "classe animal", mas tem comportamentos próprios, como latir.
+
+Verdadeiro ou Falso:
+( ) Uma classe filha herda apenas os métodos da classe pai, mas não os atributos.
+R= Falso. Pois, a classe filha herda tanto os métodos quanto os atributos da classe pai (a menos que sejam privados).
+
+( ) O principal benefício da herança é evitar a repetição de código.
+R= Verdadeiro. A herança permite reaproveitar código, deixando o programa mais simples e organizado.
+
+( ) Em Python, uma classe pode herdar de múltiplas classes pai.
+R= Verdadeiro.
+Em Python é possível fazer herança múltipla, ou seja, uma classe pode herdar de duas ou mais classes ao mesmo tempo.

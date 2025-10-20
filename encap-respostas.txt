@@ -1,0 +1,6 @@
+resposta encapsulamento:
+para evitar que os atributos não sejam alterados de forma incorreta, o que pode prejudicar o funcionamento do restante do código.
+Os métodos getters e setters permitem controlar o acesso aos dados, validar valores antes de alterar um atributo.
+
+Em Python, qual é a convenção usada para indicar que um atributo deve ser tratado como "privado" e não acessado de fora da classe?
+Resposta Letra: B
